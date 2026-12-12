@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 416" width="1200" height="416" role="img" aria-labelledby="pt-title pt-desc">
+  <title id="pt-title">Periodic Table of Engineering &amp; Stack</title>
+  <desc id="pt-desc">Periodic-table inspired Paper UI grid of Shubham Datarkar's verified engineering stack across languages, frontend, backend, data, infrastructure, and quality/AI.</desc>
+
+  <defs>
+    <pattern id="paper-dots-pt" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.1" fill="#0F1111" fill-opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <!-- Dotted Canvas -->
+  <rect x="0" y="0" width="1200" height="416" rx="12" fill="#FAFAF8"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="414.5" rx="11.25" fill="url(#paper-dots-pt)" stroke="#0F1111" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Header & Family Legend -->
+  <circle cx="38" cy="34" r="4.5" fill="#FE5100"/>
+  <text x="52" y="39" font-family="'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#0F1111">
+    02 / PERIODIC TABLE OF STACK
+  </text>
+
+  <!-- Legend dots -->
+  <g font-family="'Poppins', sans-serif" font-size="11" font-weight="600" fill="#6B6B6B">
+    <circle cx="628" cy="35" r="4" fill="#FE5100"/><text x="638" y="39">Languages</text>
+    <circle cx="718" cy="35" r="4" fill="#269CEF"/><text x="728" y="39">Frontend</text>
+    <circle cx="802" cy="35" r="4" fill="#4AB765"/><text x="812" y="39">Backend</text>
+    <circle cx="882" cy="35" r="4" fill="#960D32"/><text x="892" y="39">Data</text>
+    <circle cx="942" cy="35" r="4" fill="#FFCC1C"/><text x="952" y="39">Infra</text>
+    <circle cx="1002" cy="35" r="4" fill="#FF4D93"/><text x="1012" y="39">Quality &amp; AI</text>
+  </g>
+
+  <!-- 6 columns x 3 rows = 18 Element Tiles (each 178w x 102h, gap 15, left margin 28) -->
+  <!-- ROW 1: y = 58 -->
+  <!-- 01 Ts -->
+  <g transform="translate(28, 58)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FE5100"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">01</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">LANG</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Ts</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">TypeScript</text>
+  </g>
+  <!-- 02 Js -->
+  <g transform="translate(221, 58)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FE5100"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">02</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">LANG</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Js</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">JavaScript</text>
+  </g>
+  <!-- 03 Py -->
+  <g transform="translate(414, 58)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FE5100"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">03</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">LANG</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Py</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Python</text>
+  </g>
+  <!-- 04 Sq -->
+  <g transform="translate(607, 58)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FE5100"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">04</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">LANG</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Sq</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">SQL / PLpgSQL</text>
+  </g>
+  <!-- 05 Re -->
+  <g transform="translate(800, 58)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#269CEF"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">05</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">UI</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Re</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">React</text>
+  </g>
+  <!-- 06 Nx -->
+  <g transform="translate(993, 58)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#269CEF"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">06</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">UI</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Nx</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Next.js</text>
+  </g>
+
+  <!-- ROW 2: y = 175 -->
+  <!-- 07 Vt -->
+  <g transform="translate(28, 175)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#269CEF"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">07</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">UI</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Vt</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Vite</text>
+  </g>
+  <!-- 08 Tw -->
+  <g transform="translate(221, 175)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#269CEF"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">08</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">UI</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Tw</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Tailwind CSS</text>
+  </g>
+  <!-- 09 Nd -->
+  <g transform="translate(414, 175)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#4AB765"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">09</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">API</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Nd</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Node.js</text>
+  </g>
+  <!-- 10 Ex -->
+  <g transform="translate(607, 175)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#4AB765"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">10</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">API</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Ex</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Express</text>
+  </g>
+  <!-- 11 Pr -->
+  <g transform="translate(800, 175)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#4AB765"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">11</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">ORM</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Pr</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Prisma</text>
+  </g>
+  <!-- 12 Pg -->
+  <g transform="translate(993, 175)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#960D32"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">12</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">DATA</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Pg</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">PostgreSQL</text>
+  </g>
+
+  <!-- ROW 3: y = 292 -->
+  <!-- 13 Sb -->
+  <g transform="translate(28, 292)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#960D32"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">13</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">DATA</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Sb</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Supabase</text>
+  </g>
+  <!-- 14 Rd -->
+  <g transform="translate(221, 292)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#960D32"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">14</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">DATA</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Rd</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Redis</text>
+  </g>
+  <!-- 15 Dk -->
+  <g transform="translate(414, 292)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FFCC1C"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">15</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">INFRA</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Dk</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Docker</text>
+  </g>
+  <!-- 16 Ga -->
+  <g transform="translate(607, 292)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FFCC1C"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">16</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">CI/CD</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Ga</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">GitHub Actions</text>
+  </g>
+  <!-- 17 Pw -->
+  <g transform="translate(800, 292)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FF4D93"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">17</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">TEST</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Pw</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Playwright · Vitest</text>
+  </g>
+  <!-- 18 Ai -->
+  <g transform="translate(993, 292)">
+    <rect width="178" height="102" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="3.5" fill="#FF4D93"/>
+    <text x="26" y="22" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="600" fill="#6B6B6B">18</text>
+    <text x="164" y="22" text-anchor="end" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#6B6B6B">AI</text>
+    <text x="16" y="64" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="30" font-weight="800" fill="#0F1111">Ai</text>
+    <text x="16" y="88" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#24272B">Anthropic · Claude</text>
+  </g>
+</svg>

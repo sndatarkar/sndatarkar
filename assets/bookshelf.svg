@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 358" width="1200" height="358" role="img" aria-labelledby="bk-title bk-desc">
+  <title id="bk-title">The Bookshelf</title>
+  <desc id="bk-desc">Paper UI bookshelf inspired by shubhamdatarkar.com featuring 10 books standing on a 3D ink-outlined shelf ledge.</desc>
+
+  <defs>
+    <pattern id="paper-dots-bk" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.1" fill="#0F1111" fill-opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="358" rx="12" fill="#FAFAF8"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="356.5" rx="11.25" fill="url(#paper-dots-bk)" stroke="#0F1111" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <circle cx="38" cy="34" r="4.5" fill="#FFCC1C"/>
+  <text x="52" y="39" font-family="'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#0F1111">
+    05 / THE BOOKSHELF
+  </text>
+  <text x="1172" y="39" text-anchor="end" font-family="'Poppins', sans-serif" font-size="12" font-weight="500" fill="#6B6B6B">
+    10 books that shaped how I build, write &amp; ship
+  </text>
+
+  <!-- Inner Paper Card framing the shelf -->
+  <rect x="28" y="56" width="1144" height="278" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+
+  <!-- Shelf baseline at y = 278 -->
+  <!-- BOOK 1 (OPENED COVER): Atomic Habits (x=78, y=68, w=178, h=210) -->
+  <g transform="translate(78, 68)">
+    <rect width="178" height="210" rx="4" fill="#F2F2F2" stroke="#24272B" stroke-width="1.5"/>
+    <text x="16" y="24" font-family="'Poppins', sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#6B6B6B">TINY CHANGES,</text>
+    <text x="16" y="36" font-family="'Poppins', sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#6B6B6B">REMARKABLE RESULTS</text>
+    <rect x="16" y="46" width="32" height="2.5" fill="#FE5100"/>
+    <text x="16" y="108" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="26" font-weight="800" fill="#0F1111">Atomic</text>
+    <text x="16" y="136" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="26" font-weight="800" fill="#0F1111">Habits</text>
+    <line x1="16" y1="176" x2="162" y2="176" stroke="#0F1111" stroke-opacity="0.15" stroke-width="1"/>
+    <text x="16" y="196" font-family="'Poppins', sans-serif" font-size="11.5" font-weight="600" fill="#24272B">James Clear</text>
+    <circle cx="154" cy="192" r="6.5" fill="#FE5100"/>
+  </g>
+
+  <!-- BOOK 2 SPINE: Breakthrough Advertising (x=270, y=58? wait keep inside card y>=66, h=212) -->
+  <g transform="translate(270, 66)">
+    <rect width="48" height="212" rx="4" fill="#1A1D24" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#FFCC1C"/>
+    <text x="24" y="114" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#FFCC1C" transform="rotate(90 24 114)">BREAKTHROUGH ADV.</text>
+    <text x="24" y="198" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#F2F2F2" opacity="0.65">SCH</text>
+  </g>
+
+  <!-- BOOK 3 SPINE: Shoe Dog -->
+  <g transform="translate(328, 76)">
+    <rect width="48" height="202" rx="4" fill="#0F1111" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#FE5100"/>
+    <text x="24" y="108" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#FE5100" transform="rotate(90 24 108)">SHOE DOG</text>
+    <text x="24" y="188" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#F2F2F2" opacity="0.65">KNI</text>
+  </g>
+
+  <!-- BOOK 4 SPINE: Ogilvy on Advertising -->
+  <g transform="translate(386, 70)">
+    <rect width="48" height="208" rx="4" fill="#FF4D93" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#FFCC1C"/>
+    <text x="24" y="110" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#FFFFFF" transform="rotate(90 24 110)">OGILVY ON ADS</text>
+    <text x="24" y="194" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#FFFFFF" opacity="0.8">OGI</text>
+  </g>
+
+  <!-- BOOK 5 SPINE: Steve Jobs -->
+  <g transform="translate(444, 62)">
+    <rect width="50" height="216" rx="4" fill="#F2F2F2" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="17" y="12" width="16" height="4" rx="2" fill="#269CEF"/>
+    <text x="25" y="114" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#0F1111" transform="rotate(90 25 114)">STEVE JOBS</text>
+    <text x="25" y="202" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#0F1111" opacity="0.6">ISA</text>
+  </g>
+
+  <!-- BOOK 6 SPINE: Obviously Awesome -->
+  <g transform="translate(504, 82)">
+    <rect width="48" height="196" rx="4" fill="#FE5100" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#0F1111"/>
+    <text x="24" y="104" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#0F1111" transform="rotate(90 24 104)">OBVIOUSLY AWESOME</text>
+    <text x="24" y="182" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#0F1111" opacity="0.7">DUN</text>
+  </g>
+
+  <!-- BOOK 7 SPINE: Psychology of Money -->
+  <g transform="translate(562, 74)">
+    <rect width="48" height="204" rx="4" fill="#4AB765" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#F2F2F2"/>
+    <text x="24" y="108" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10" font-weight="700" letter-spacing="0.6" fill="#0F1111" transform="rotate(90 24 108)">PSYCHOLOGY OF MONEY</text>
+    <text x="24" y="190" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#0F1111" opacity="0.7">HOU</text>
+  </g>
+
+  <!-- BOOK 8 SPINE: Meditations -->
+  <g transform="translate(620, 74)">
+    <rect width="48" height="204" rx="4" fill="#1A1D24" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#FF4D93"/>
+    <text x="24" y="108" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#F2F2F2" transform="rotate(90 24 108)">MEDITATIONS</text>
+    <text x="24" y="190" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#F2F2F2" opacity="0.65">AUR</text>
+  </g>
+
+  <!-- BOOK 9 SPINE: Zero to One -->
+  <g transform="translate(678, 78)">
+    <rect width="48" height="200" rx="4" fill="#269CEF" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#0F1111"/>
+    <text x="24" y="106" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#0F1111" transform="rotate(90 24 106)">ZERO TO ONE</text>
+    <text x="24" y="186" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#0F1111" opacity="0.7">THI</text>
+  </g>
+
+  <!-- BOOK 10 SPINE: Almanack of Naval -->
+  <g transform="translate(736, 76)">
+    <rect width="48" height="202" rx="4" fill="#FFCC1C" stroke="#24272B" stroke-width="1.5"/>
+    <rect x="16" y="12" width="16" height="4" rx="2" fill="#FE5100"/>
+    <text x="24" y="108" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0F1111" transform="rotate(90 24 108)">ALMANACK OF NAVAL</text>
+    <text x="24" y="188" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="8" font-weight="600" fill="#0F1111" opacity="0.7">JOR</text>
+  </g>
+
+  <!-- Right-side Paper UI Reading Notes Card inside shelf panel -->
+  <g transform="translate(814, 72)">
+    <rect width="328" height="196" rx="8" fill="#FAFAF8" stroke="#0F1111" stroke-opacity="0.14" stroke-width="1.2"/>
+    <text x="18" y="28" font-family="'Poppins', sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" fill="#6B6B6B">MARGIN NOTES</text>
+    <line x1="18" y1="38" x2="310" y2="38" stroke="#0F1111" stroke-opacity="0.1" stroke-width="1"/>
+
+    <circle cx="24" cy="58" r="3.5" fill="#FE5100"/>
+    <text x="36" y="62" font-family="'Poppins', sans-serif" font-size="11.5" font-weight="700" fill="#0F1111">Atomic Habits</text>
+    <text x="36" y="78" font-family="'Poppins', sans-serif" font-size="11" fill="#6B6B6B">Systems beat goals. Compounding wins.</text>
+
+    <circle cx="24" cy="104" r="3.5" fill="#269CEF"/>
+    <text x="36" y="108" font-family="'Poppins', sans-serif" font-size="11.5" font-weight="700" fill="#0F1111">Zero to One</text>
+    <text x="36" y="124" font-family="'Poppins', sans-serif" font-size="11" fill="#6B6B6B">Distribution matters as much as product.</text>
+
+    <circle cx="24" cy="150" r="3.5" fill="#FFCC1C"/>
+    <text x="36" y="154" font-family="'Poppins', sans-serif" font-size="11.5" font-weight="700" fill="#0F1111">Almanack of Naval</text>
+    <text x="36" y="170" font-family="'Poppins', sans-serif" font-size="11" fill="#6B6B6B">Code &amp; media are permissionless leverage.</text>
+  </g>
+
+  <!-- 3D Paper UI Shelf Ledge -->
+  <rect x="64" y="278" width="1072" height="10" rx="5" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+
+  <!-- Bottom shelf caption -->
+  <text x="64" y="314" font-family="'Poppins', sans-serif" font-size="12" font-weight="600" fill="#0F1111">
+    Atomic Habits
+  </text>
+  <text x="156" y="314" font-family="'Poppins', sans-serif" font-size="12" fill="#6B6B6B">
+    — Systems beat goals. The operating manual behind compounding work.
+  </text>
+  <text x="1136" y="314" text-anchor="end" font-family="'Poppins', sans-serif" font-size="11" font-weight="600" fill="#6B6B6B">
+    shubhamdatarkar.com/bookshelf
+  </text>
+</svg>

@@ -1,103 +1,111 @@
-![Shubham Datarkar — Product Builder & Engineer](./assets/profile-banner.svg)
-
-# Shubham Datarkar
-
-**Product Builder & Engineer**
-
-I build products, turn ideas into working software, and care about the details between the first commit and production.
-
-Currently building [Meeticulous](https://meeticulous.com).
-
-[shubhamdatarkar.com](https://shubhamdatarkar.com) · [meeticulous.com](https://meeticulous.com) · [rajmudramedia.com](https://rajmudramedia.com) · [timewheel.co.in](https://timewheel.co.in) · [GitHub](https://github.com/sndatarkar)
-
----
-
-## What I'm Building
-
-### [Meeticulous](https://meeticulous.com)
-
-An online booking and payments platform built for independent professionals, creators, coaches, consultants, and small studios who sell their time and expertise.
-
-- **Booking & scheduling** — Public host pages, service listings, availability management, and slot booking through a single link.
-- **Payments & operations** — Upfront payment collection with Razorpay and UPI support, automated appointment reminders, Google Calendar sync, and a role-based admin back office.
-- **Architecture** — Full-stack web platform combining a Vite/React client and Node.js/Express API backed by Supabase (PostgreSQL, Auth, Storage) and Redis, with automated CI, migration gates, smoke tests, and performance checks.
-
-[Visit meeticulous.com](https://meeticulous.com)
-
-### Ventures & Web Presence
-
-| Property | Focus | Link |
-| :--- | :--- | :--- |
-| **Personal Website** | Writing, work, case studies, and experiments | [shubhamdatarkar.com](https://shubhamdatarkar.com) |
-| **Meeticulous** | Online booking and payments platform for independent professionals | [meeticulous.com](https://meeticulous.com) |
-| **Rajmudra Media** | Official company website | [rajmudramedia.com](https://rajmudramedia.com) |
-| **Timewheel** | Digital marketing agency | [timewheel.co.in](https://timewheel.co.in) |
-
----
-
-## Engineering Interests
-
-| Area | Focus |
-| :--- | :--- |
-| **Product Engineering** | Taking ideas from product scope and data modeling through production launch and iteration. |
-| **System Design** | Multi-tenant SaaS architectures, payment workflows, background job queues, and relational schema design. |
-| **Frontend Engineering** | Responsive web interfaces built with TypeScript, React, Next.js, Vite, and Tailwind CSS. |
-| **Backend Engineering** | REST APIs, authentication, webhook pipelines, and database migrations with Node.js, Express, Prisma, and PostgreSQL. |
-| **AI-assisted Development** | Integrating LLM workflows with the Anthropic SDK and maintaining structured repository context for agentic engineering. |
-| **Automation** | Scheduled workflows, data enrichment pipelines, automated backups, and deployment gates. |
-| **Quality Engineering** | Unit, integration, and end-to-end testing with Vitest and Playwright alongside smoke and performance checks. |
-| **DevOps and Infrastructure** | Containerized services with Docker, CI/CD pipelines with GitHub Actions, observability with Sentry, and deployments on Vercel. |
-
----
-
-## Technology Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, SQL (PL/pgSQL), HTML, CSS |
-| **Frontend** | React, Next.js, Vite, Tailwind CSS |
-| **Backend** | Node.js, Express, Prisma |
-| **Databases** | PostgreSQL, Supabase, Redis |
-| **Infrastructure** | Docker, GitHub Actions, Vercel |
-| **Tools** | Git, Playwright, Vitest, Sentry |
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,vite,tailwind,nodejs,express,prisma,postgres,supabase,redis,docker,githubactions,vercel,git,vitest,sentry&perline=10&theme=light" alt="Verified Technology Stack" />
+<p align="center">
+  <a href="https://shubhamdatarkar.com">
+    <img src="./assets/profile-banner.svg" alt="Shubham Datarkar — Product Builder & Engineer" width="100%" />
+  </a>
 </p>
 
----
+<p align="center">
+  <a href="https://shubhamdatarkar.com"><strong>shubhamdatarkar.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://meeticulous.com"><strong>meeticulous.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://rajmudramedia.com"><strong>rajmudramedia.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://timewheel.co.in"><strong>timewheel.co.in</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sndatarkar">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/sndatarkar">X</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:hello@shubhamdatarkar.com">Email</a>
+</p>
 
-## Selected Work
+<br />
 
-| Project | Description | Primary Stack |
-| :--- | :--- | :--- |
-| [**the-parliament**](https://github.com/sndatarkar/the-parliament) | Full-stack alumni network and community platform with real-time rooms, payments, background jobs, and CI/CodeQL checks. | TypeScript · Next.js · Prisma · PostgreSQL |
-| [**archflow**](https://github.com/sndatarkar/archflow) | AEC project operating system structured as a Notion-style workspace for architecture and engineering teams. | TypeScript · Next.js · Supabase |
-| [**ticket-dino**](https://github.com/sndatarkar/ticket-dino) | Mobile-first event ticketing platform with QR check-in, Redis rate limiting, and Razorpay checkout. | TypeScript · Next.js · Supabase · Razorpay |
-| [**datarkar-dot-com**](https://github.com/sndatarkar/datarkar-dot-com) | Personal founder platform uniting a public site, community feed, gated member area, daily browser games, and an AI writing workflow. | TypeScript · Next.js · Supabase |
-| [**lead-enricher-1**](https://github.com/sndatarkar/lead-enricher-1) | Local web app for city-wide business discovery via Google Maps (Dockerized scraper) and backlink enrichment with scoring and CSV/JSON export. | JavaScript · Node.js · Docker · Python |
-| [**indian-squad-1**](https://github.com/sndatarkar/indian-squad-1) | Cricket fan hub featuring player profiles, a Playing XI builder, quiz, and community feed. | TypeScript · Next.js · Supabase |
+<p align="center">
+  <a href="https://meeticulous.com">
+    <img src="./assets/building-ventures.svg" alt="What I'm Building & Ventures — Meeticulous, Rajmudra Media, Timewheel Studios, Personal Website" width="100%" />
+  </a>
+</p>
 
----
+<br />
 
-## Engineering Activity
+<p align="center">
+  <img src="./assets/periodic-stack.svg" alt="Periodic Table of Engineering & Stack" width="100%" />
+</p>
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/sndatarkar/sndatarkar/output/github-snake.svg)
+<br />
 
----
+<p align="center">
+  <img src="./assets/selected-work.svg" alt="Selected Public Repositories" width="100%" />
+</p>
 
-## Engineering Philosophy
+<p align="center">
+  <a href="https://github.com/sndatarkar/the-parliament"><code>the-parliament</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sndatarkar/archflow"><code>archflow</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sndatarkar/ticket-dino"><code>ticket-dino</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sndatarkar/datarkar-dot-com"><code>datarkar-dot-com</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sndatarkar/lead-enricher-1"><code>lead-enricher-1</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/sndatarkar/indian-squad-1"><code>indian-squad-1</code></a>
+</p>
 
-- Build for real problems.
-- Prefer clarity over unnecessary complexity.
-- Design systems for maintainability.
-- Automate repetitive work.
-- Document important technical decisions.
-- Test before shipping.
-- Improve through iteration.
+<br />
 
----
+<p align="center">
+  <img src="./assets/experience-timeline.svg" alt="Experience & Career Timeline" width="100%" />
+</p>
 
-Ideas → Engineering → Shipping → Learning
+<br />
 
-[GitHub](https://github.com/sndatarkar) · [shubhamdatarkar.com](https://shubhamdatarkar.com) · [meeticulous.com](https://meeticulous.com) · [rajmudramedia.com](https://rajmudramedia.com) · [timewheel.co.in](https://timewheel.co.in)
+<p align="center">
+  <a href="https://shubhamdatarkar.com/bookshelf">
+    <img src="./assets/bookshelf.svg" alt="The Bookshelf — 10 Books" width="100%" />
+  </a>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://shubhamdatarkar.com/tweets">
+    <img src="./assets/notes-and-principles.svg" alt="Field Notes & Operating Principles" width="100%" />
+  </a>
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/activity-header.svg" alt="Engineering Activity Header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sndatarkar/sndatarkar/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://meeticulous.com/sndatarkar">
+    <img src="./assets/footer-socials.svg" alt="Ideas → Engineering → Shipping → Learning" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sndatarkar">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://shubhamdatarkar.com">shubhamdatarkar.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://meeticulous.com">meeticulous.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://rajmudramedia.com">rajmudramedia.com</a>
+  &nbsp;·&nbsp;
+  <a href="https://timewheel.co.in">timewheel.co.in</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sndatarkar">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/sndatarkar">X</a>
+</p>

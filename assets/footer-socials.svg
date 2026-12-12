@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-labelledby="ft-title ft-desc">
+  <title id="ft-title">Shubham Datarkar — Sign Off</title>
+  <desc id="ft-desc">Paper UI closing bar: Ideas to Engineering to Shipping to Learning.</desc>
+
+  <defs>
+    <pattern id="paper-dots-ft" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.1" fill="#0F1111" fill-opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="116" rx="12" fill="#FAFAF8"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="114.5" rx="11.25" fill="url(#paper-dots-ft)" stroke="#0F1111" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <rect x="28" y="20" width="1144" height="76" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+
+  <circle cx="54" cy="58" r="5" fill="#960D32"/>
+  <circle cx="70" cy="58" r="5" fill="#4AB765"/>
+  <circle cx="86" cy="58" r="5" fill="#FE5100"/>
+
+  <text x="112" y="63" font-family="'Bricolage Grotesque', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F1111">
+    Ideas  →  Engineering  →  Shipping  →  Learning
+  </text>
+
+  <text x="1146" y="63" text-anchor="end" font-family="'Poppins', sans-serif" font-size="12.5" font-weight="600" fill="#6B6B6B">
+    Nagpur, India  ·  hello@shubhamdatarkar.com
+  </text>
+</svg>

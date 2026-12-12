@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 374" width="1200" height="374" role="img" aria-labelledby="np-title np-desc">
+  <title id="np-title">Field Notes &amp; Operating Principles</title>
+  <desc id="np-desc">Paper UI tweet-style field notes and six engineering &amp; founder operating principles by Shubham Datarkar.</desc>
+
+  <defs>
+    <pattern id="paper-dots-np" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.1" fill="#0F1111" fill-opacity="0.11"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="374" rx="12" fill="#FAFAF8"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="372.5" rx="11.25" fill="url(#paper-dots-np)" stroke="#0F1111" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <circle cx="38" cy="34" r="4.5" fill="#FF4D93"/>
+  <text x="52" y="39" font-family="'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#0F1111">
+    06 / FIELD NOTES &amp; OPERATING PRINCIPLES
+  </text>
+  <text x="1172" y="39" text-anchor="end" font-family="'Poppins', sans-serif" font-size="12" font-weight="500" fill="#6B6B6B">
+    @sndatarkar · Receipts over theories
+  </text>
+
+  <!-- LEFT: 2 PAPER UI TWEET CARDS (x=28, w=554) -->
+  <!-- Tweet 1 -->
+  <g transform="translate(28, 56)">
+    <rect width="554" height="140" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <!-- Mini SdMark avatar -->
+    <g transform="translate(18, 18) scale(0.72)">
+      <rect x="4.5" y="4.5" width="39" height="39" rx="7.5" fill="#F2F2F2" stroke="#0F1111" stroke-width="2.6"/>
+      <path d="M8.5 39.5h31" stroke="#FFCC1C" stroke-width="2" stroke-linecap="round"/>
+      <g stroke="#FE5100" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(-0.7 -3)">
+        <path d="M21.6 21.2c-1-1.7-2.9-2.7-5.1-2.7-2.9 0-5 1.6-5 4.1 0 5.4 10.6 3.1 10.6 8.9 0 2.7-2.3 4.6-5.6 4.6-2.5 0-4.6-1-5.8-3"/>
+        <path d="M36.3 31.2a5.1 5.3 0 1 1-10.2 0 5.1 5.3 0 0 1 10.2 0Z"/>
+        <path d="M36.3 18.6v17.7"/>
+      </g>
+    </g>
+    <text x="64" y="34" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="14" font-weight="800" fill="#0F1111">Shubham Datarkar</text>
+    <text x="206" y="34" font-family="'Poppins', sans-serif" font-size="12" fill="#6B6B6B">@sndatarkar</text>
+    <rect x="472" y="18" width="64" height="22" rx="6" fill="#FAFAF8" stroke="#0F1111" stroke-opacity="0.15" stroke-width="1"/>
+    <text x="504" y="33" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#FE5100">#product</text>
+
+    <text x="20" y="76" font-family="'Poppins', sans-serif" font-size="13.5" font-weight="500" fill="#24272B">
+      Build what you market. Market what you build.
+    </text>
+    <text x="20" y="98" font-family="'Poppins', sans-serif" font-size="12.5" fill="#6B6B6B">
+      A real shipped product and a working funnel beat a hundred
+    </text>
+    <text x="20" y="116" font-family="'Poppins', sans-serif" font-size="12.5" fill="#6B6B6B">
+      recycled threads. Skin in the game is the credential.
+    </text>
+  </g>
+
+  <!-- Tweet 2 -->
+  <g transform="translate(28, 210)">
+    <rect width="554" height="140" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+    <g transform="translate(18, 18) scale(0.72)">
+      <rect x="4.5" y="4.5" width="39" height="39" rx="7.5" fill="#F2F2F2" stroke="#0F1111" stroke-width="2.6"/>
+      <path d="M8.5 39.5h31" stroke="#FFCC1C" stroke-width="2" stroke-linecap="round"/>
+      <g stroke="#FE5100" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(-0.7 -3)">
+        <path d="M21.6 21.2c-1-1.7-2.9-2.7-5.1-2.7-2.9 0-5 1.6-5 4.1 0 5.4 10.6 3.1 10.6 8.9 0 2.7-2.3 4.6-5.6 4.6-2.5 0-4.6-1-5.8-3"/>
+        <path d="M36.3 31.2a5.1 5.3 0 1 1-10.2 0 5.1 5.3 0 0 1 10.2 0Z"/>
+        <path d="M36.3 18.6v17.7"/>
+      </g>
+    </g>
+    <text x="64" y="34" font-family="'Bricolage Grotesque', 'Poppins', sans-serif" font-size="14" font-weight="800" fill="#0F1111">Shubham Datarkar</text>
+    <text x="206" y="34" font-family="'Poppins', sans-serif" font-size="12" fill="#6B6B6B">@sndatarkar</text>
+    <rect x="456" y="18" width="80" height="22" rx="6" fill="#FAFAF8" stroke="#0F1111" stroke-opacity="0.15" stroke-width="1"/>
+    <text x="496" y="33" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="10" font-weight="600" fill="#4AB765">#engineering</text>
+
+    <text x="20" y="76" font-family="'Poppins', sans-serif" font-size="13.5" font-weight="500" fill="#24272B">
+      I care about the details between the first commit and production.
+    </text>
+    <text x="20" y="98" font-family="'Poppins', sans-serif" font-size="12.5" fill="#6B6B6B">
+      Clean schemas, automated tests, migration gates, observability,
+    </text>
+    <text x="20" y="116" font-family="'Poppins', sans-serif" font-size="12.5" fill="#6B6B6B">
+      and documentation that makes future-you grateful.
+    </text>
+  </g>
+
+  <!-- RIGHT: 6 OPERATING PRINCIPLES CARD (x=602, y=56, w=570, h=294) -->
+  <rect x="602" y="56" width="570" height="294" rx="10" fill="#FFFFFF" stroke="#24272B" stroke-width="1.5"/>
+
+  <g font-family="'Poppins', sans-serif">
+    <!-- 01 -->
+    <text x="624" y="92" font-size="11.5" font-weight="700" fill="#FE5100">01</text>
+    <text x="654" y="92" font-size="13" font-weight="700" fill="#0F1111">Systems over hustle</text>
+    <text x="844" y="92" font-size="11.5" fill="#6B6B6B">Build mechanisms that compound.</text>
+    <line x1="624" y1="106" x2="1150" y2="106" stroke="#0F1111" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 02 -->
+    <text x="624" y="136" font-size="11.5" font-weight="700" fill="#960D32">02</text>
+    <text x="654" y="136" font-size="13" font-weight="700" fill="#0F1111">Compounding over campaigns</text>
+    <text x="890" y="136" font-size="11.5" fill="#6B6B6B">Own assets that keep growing.</text>
+    <line x1="624" y1="150" x2="1150" y2="150" stroke="#0F1111" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 03 -->
+    <text x="624" y="180" font-size="11.5" font-weight="700" fill="#269CEF">03</text>
+    <text x="654" y="180" font-size="13" font-weight="700" fill="#0F1111">Clarity over complexity</text>
+    <text x="854" y="180" font-size="11.5" fill="#6B6B6B">Design software for maintainability.</text>
+    <line x1="624" y1="194" x2="1150" y2="194" stroke="#0F1111" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 04 -->
+    <text x="624" y="224" font-size="11.5" font-weight="700" fill="#4AB765">04</text>
+    <text x="654" y="224" font-size="13" font-weight="700" fill="#0F1111">Receipts over theories</text>
+    <text x="848" y="224" font-size="11.5" fill="#6B6B6B">Test before shipping, ship to prove.</text>
+    <line x1="624" y1="238" x2="1150" y2="238" stroke="#0F1111" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 05 -->
+    <text x="624" y="268" font-size="11.5" font-weight="700" fill="#FFCC1C">05</text>
+    <text x="654" y="268" font-size="13" font-weight="700" fill="#0F1111">Automate repetitive work</text>
+    <text x="866" y="268" font-size="11.5" fill="#6B6B6B">CI, backups &amp; workflows by default.</text>
+    <line x1="624" y1="282" x2="1150" y2="282" stroke="#0F1111" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 06 -->
+    <text x="624" y="312" font-size="11.5" font-weight="700" fill="#FF4D93">06</text>
+    <text x="654" y="312" font-size="13" font-weight="700" fill="#0F1111">Judgement-led AI</text>
+    <text x="822" y="312" font-size="11.5" fill="#6B6B6B">AI accelerates execution, never thinking.</text>
+  </g>
+</svg>
