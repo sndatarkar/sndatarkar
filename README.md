@@ -8,7 +8,7 @@ I build products, turn ideas into working software, and care about the details b
 
 Currently building [Meeticulous](https://meeticulous.com).
 
-[Meeticulous](https://meeticulous.com) · [GitHub](https://github.com/sndatarkar)
+[shubhamdatarkar.com](https://shubhamdatarkar.com) · [meeticulous.com](https://meeticulous.com) · [rajmudramedia.com](https://rajmudramedia.com) · [timewheel.co.in](https://timewheel.co.in) · [GitHub](https://github.com/sndatarkar)
 
 ---
 
@@ -20,9 +20,18 @@ An online booking and payments platform built for independent professionals, cre
 
 - **Booking & scheduling** — Public host pages, service listings, availability management, and slot booking through a single link.
 - **Payments & operations** — Upfront payment collection with Razorpay and UPI support, automated appointment reminders, Google Calendar sync, and a role-based admin back office.
-- **Architecture** — Monorepo combining a Vite/React client and Node.js/Express API backed by Supabase (PostgreSQL, Auth, Storage) and Redis, with automated CI, migration gates, smoke tests, and performance checks.
+- **Architecture** — Full-stack web platform combining a Vite/React client and Node.js/Express API backed by Supabase (PostgreSQL, Auth, Storage) and Redis, with automated CI, migration gates, smoke tests, and performance checks.
 
-[Visit meeticulous.com](https://meeticulous.com) · [View repository](https://github.com/sndatarkar/meeticulous)
+[Visit meeticulous.com](https://meeticulous.com)
+
+### Ventures & Web Presence
+
+| Property | Focus | Link |
+| :--- | :--- | :--- |
+| **Personal Website** | Writing, work, case studies, and experiments | [shubhamdatarkar.com](https://shubhamdatarkar.com) |
+| **Meeticulous** | Online booking and payments platform for independent professionals | [meeticulous.com](https://meeticulous.com) |
+| **Rajmudra Media** | Official company website | [rajmudramedia.com](https://rajmudramedia.com) |
+| **Timewheel** | Digital marketing agency | [timewheel.co.in](https://timewheel.co.in) |
 
 ---
 
@@ -62,12 +71,12 @@ An online booking and payments platform built for independent professionals, cre
 
 | Project | Description | Primary Stack |
 | :--- | :--- | :--- |
-| [**meeticulous**](https://github.com/sndatarkar/meeticulous) | Multi-tenant appointment-booking and payments SaaS with host scheduling, Razorpay checkout, and a role-based admin panel. | React · Node.js · Express · Supabase |
 | [**the-parliament**](https://github.com/sndatarkar/the-parliament) | Full-stack alumni network and community platform with real-time rooms, payments, background jobs, and CI/CodeQL checks. | TypeScript · Next.js · Prisma · PostgreSQL |
 | [**archflow**](https://github.com/sndatarkar/archflow) | AEC project operating system structured as a Notion-style workspace for architecture and engineering teams. | TypeScript · Next.js · Supabase |
 | [**ticket-dino**](https://github.com/sndatarkar/ticket-dino) | Mobile-first event ticketing platform with QR check-in, Redis rate limiting, and Razorpay checkout. | TypeScript · Next.js · Supabase · Razorpay |
 | [**datarkar-dot-com**](https://github.com/sndatarkar/datarkar-dot-com) | Personal founder platform uniting a public site, community feed, gated member area, daily browser games, and an AI writing workflow. | TypeScript · Next.js · Supabase |
 | [**lead-enricher-1**](https://github.com/sndatarkar/lead-enricher-1) | Local web app for city-wide business discovery via Google Maps (Dockerized scraper) and backlink enrichment with scoring and CSV/JSON export. | JavaScript · Node.js · Docker · Python |
+| [**indian-squad-1**](https://github.com/sndatarkar/indian-squad-1) | Cricket fan hub featuring player profiles, a Playing XI builder, quiz, and community feed. | TypeScript · Next.js · Supabase |
 
 ---
 
@@ -91,4 +100,4 @@ An online booking and payments platform built for independent professionals, cre
 
 Ideas → Engineering → Shipping → Learning
 
-[GitHub](https://github.com/sndatarkar) · [Meeticulous](https://meeticulous.com)
+[GitHub](https://github.com/sndatarkar) · [shubhamdatarkar.com](https://shubhamdatarkar.com) · [meeticulous.com](https://meeticulous.com) · [rajmudramedia.com](https://rajmudramedia.com) · [timewheel.co.in](https://timewheel.co.in)
