@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Shubham Datarkar — Product Builder &amp; Engineer</title>
+  <desc id="banner-desc">Minimalist editorial GitHub profile header for Shubham Datarkar, Product Builder and Engineer currently building Meeticulous.</desc>
+
+  <defs>
+    <pattern id="swiss-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F3F4F6" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1200" height="220" rx="6" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="5.5" fill="url(#swiss-grid)" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Subtle architectural geometry on right -->
+  <g stroke="#E5E7EB" stroke-width="1" fill="none">
+    <line x1="880" y1="0" x2="880" y2="220"/>
+    <line x1="880" y1="110" x2="1200" y2="110"/>
+    <circle cx="1040" cy="110" r="64"/>
+    <circle cx="1040" cy="110" r="32" stroke-dasharray="3 4"/>
+    <line x1="1040" y1="26" x2="1040" y2="194"/>
+    <line x1="956" y1="110" x2="1124" y2="110"/>
+  </g>
+  <circle cx="1040" cy="110" r="4" fill="#1A7F37"/>
+  <circle cx="1085" cy="65" r="2.5" fill="#9CA3AF"/>
+  <circle cx="995" cy="155" r="2.5" fill="#9CA3AF"/>
+
+  <!-- Left editorial accent bar -->
+  <rect x="48" y="42" width="3" height="136" fill="#1A7F37"/>
+
+  <!-- Eyebrow -->
+  <text x="68" y="60" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.8" fill="#6B7280">
+    GITHUB / @SNDATARKAR
+  </text>
+
+  <!-- Primary Name -->
+  <text x="68" y="108" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.8" fill="#111827">
+    Shubham Datarkar
+  </text>
+
+  <!-- Role Subtitle -->
+  <text x="68" y="140" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#374151">
+    Product Builder &amp; Engineer
+  </text>
+
+  <!-- Divider & Status line -->
+  <line x1="68" y1="158" x2="540" y2="158" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="74" cy="176" r="4" fill="#1A7F37"/>
+  <text x="86" y="180" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#4B5563">
+    Currently building Meeticulous · meeticulous.com
+  </text>
+</svg>
